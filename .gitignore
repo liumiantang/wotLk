@@ -1,0 +1,22 @@
+# Unreal Engine regenerable caches & editor state
+world/Intermediate/
+world/DerivedDataCache/
+world/Binaries/
+world/Saved/Logs/
+world/Saved/Autosaves/
+world/Saved/Crashes/
+world/Saved/ShaderDebugInfo/
+world/Saved/ToolsetDevManifests/
+world/Saved/Config/
+world/Saved/SourceControl/
+world/Saved/Collections/
+world/Saved/Interchange/
+world/Saved/Screenshots/
+world/Saved/UnrealBuildTool/
+world/Saved/AutoScreenshot.png
+
+# Blender backups & Python bytecode
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
